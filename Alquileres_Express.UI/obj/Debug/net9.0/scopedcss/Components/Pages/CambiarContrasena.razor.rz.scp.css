@@ -1,0 +1,84 @@
+/* Basic styling for the login page */
+.login-container[b-95lrm20xbm] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 60px);
+    /* Adjust based on your header/footer height */
+    background-color: #495d54;
+    /* Light grey background */
+    padding: 20px;
+}
+
+.login-card[b-95lrm20xbm] {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-title[b-95lrm20xbm] {
+    margin-bottom: 30px;
+    color: #333;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.form-group[b-95lrm20xbm] {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label[b-95lrm20xbm] {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 500;
+}
+
+.form-control[b-95lrm20xbm] {
+    width: calc(100% - 20px);
+    /* Adjust for padding */
+    padding: 12px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box;
+    /* Include padding in width */
+}
+
+.form-control:focus[b-95lrm20xbm] {
+    border-color: #007bff;
+    /* Highlight on focus */
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.btn-primary[b-95lrm20xbm] {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.btn-primary:hover[b-95lrm20xbm] {
+    background-color: #0056b3;
+}
+
+.validation-message[b-95lrm20xbm] {
+    color: #dc3545;
+    /* Red color for error messages */
+    font-size: 14px;
+    margin-top: 5px;
+    display: block;
+}
